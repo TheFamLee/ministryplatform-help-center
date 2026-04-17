@@ -1,0 +1,158 @@
+{
+  "filesAudited": 1262,
+  "missingAssets": [],
+  "brokenInternalLinks": [],
+  "smallBodies": [
+    {
+      "file": "docs/help-topics/integrations/twilio.md",
+      "bytes": 150
+    },
+    {
+      "file": "docs/help-topics/platform/advanced-users/processes/submit-multiple-records-at-the-same-time.md",
+      "bytes": 273
+    },
+    {
+      "file": "docs/help-topics/platform/advanced-users/system-administration/security-roles/add-security-roles.md",
+      "bytes": 250
+    },
+    {
+      "file": "docs/help-topics/platform/contributions/donors/giving-unit-summary/set-online-payment-types.md",
+      "bytes": 276
+    },
+    {
+      "file": "docs/help-topics/support--services/customer-portal/customer-portal-release-notes/june-2024.md",
+      "bytes": 170
+    }
+  ],
+  "turndownArtifacts": [
+    {
+      "file": "docs/help-topics/platform/communications/bulk-mail/export-data-for-bulk-mailing.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/platform/customizations/record-insights/text--tokens.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/pocketplatform/sermons/sermon-widget.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/communication-widgets/custom-form-widget/configuring-custom-form.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/communication-widgets/my-subscriptions/configuring-my-subscriptions.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/communication-widgets/one-click-unsubscribe/configuring-one-click-unsubscribe.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/communication-widgets/prayer--feedback/configuring-prayer--feedback.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/communication-widgets/rss-feeds/configuring-rss-feeds.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/communication-widgets/subscribe-to-publication/configuring-subscribe-to-publication.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/event-widgets/event-details--registration/configuring-event-details--registration.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/event-widgets/event-finder/configuring-event-finder.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/event-widgets/invoice-details--payment/configuring-invoice-details--payment.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/event-widgets/plan-your-visit/configuring-plan-your-visit.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/giving-widgets/make-a-pledge-widget/configuring-make-a-pledge.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/giving-widgets/my-contribution-statements/configuring-my-contribution-statements.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/giving-widgets/my-giving/configuring-my-giving.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/giving-widgets/my-pledges/configuring-my-pledges.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/group-widgets/group-details/configuring-group-details.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/group-widgets/group-finder/configuring-group-finder.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/group-widgets/my-groups/configuring-my-groups.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/mission-trip-widgets/mission-trip-details/configuring-mission-trip-detail.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/mission-trip-widgets/mission-trip-finder/configuring-mission-trip-finder.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/mission-trip-widgets/my-mission-trips/configuring-my-mission-trips.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/opportunity-widgets/opportunity-details/configuring-opportunity-details.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/opportunity-widgets/opportunity-finder/configuring-opportunity-finder.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/specific-cms-tips.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/user-widgets/about-me/configuring-about-me.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/user-widgets/language--locale/configuring-language--locale.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/user-widgets/login/configuring-login.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/user-widgets/my-household/configuring-my-household.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/user-widgets/online-directory/configuring-online-directory.md",
+      "pattern": "/<div\\b/i"
+    },
+    {
+      "file": "docs/help-topics/widgets/user-widgets/user-defined-labels/configuring-user-defined-labels.md",
+      "pattern": "/<div\\b/i"
+    }
+  ],
+  "emptyPages": []
+}

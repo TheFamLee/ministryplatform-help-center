@@ -1,0 +1,20 @@
+{
+  "name": "mp-helpcenter-context7",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scraped MinistryPlatform Help Center content, structured for Context7 MCP ingestion.",
+  "scripts": {
+    "discover": "node scripts/discover.mjs",
+    "crawl": "node scripts/crawl.mjs",
+    "assets": "node scripts/download-assets.mjs",
+    "build": "node scripts/build.mjs",
+    "enrich": "node scripts/enrich-video-library.mjs",
+    "index": "node scripts/build-index.mjs",
+    "all": "npm run discover && npm run crawl && npm run assets && npm run build && npm run enrich && npm run index"
+  },
+  "dependencies": {
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  }
+}

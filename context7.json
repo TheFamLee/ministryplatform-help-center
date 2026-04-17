@@ -1,0 +1,19 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "MinistryPlatform Help Center",
+  "description": "Mirror of the MinistryPlatform Help Center (help.acst.com) as markdown — 1,196 pages plus curated section summaries — for querying by AI coding assistants via Context7 MCP.",
+  "folders": ["docs"],
+  "excludeFolders": [
+    "_discovery",
+    "assets",
+    "node_modules",
+    ".playwright-mcp"
+  ],
+  "excludeFiles": ["package-lock.json"],
+  "rules": [
+    "Every page preserves its canonical source URL in the `source_url` frontmatter field — cite that when answering users so they can verify on help.acst.com.",
+    "Start with llms.txt at the repo root for the flat page index; drill into docs/<section>/README.md files for curated summaries before reading individual pages.",
+    "Known source-side typos are catalogued in _discovery/source-issues.md — consult it before reporting corpus errors.",
+    "Content is © ACS Technologies, mirrored with permission. This repository is not an official ACS Technologies product."
+  ]
+}

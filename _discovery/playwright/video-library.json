@@ -1,0 +1,322 @@
+{
+  "source_url": "https://help.acst.com/en/ministryplatform/video-library/ministryplatform-video-library",
+  "captured_at": "2026-04-16T20:29:34.456Z",
+  "intro": "Learn how to do certain tasks in MinistryPlatform.\n\nWe're working on growing our collection of short, task-focused videos. Right now, we have two broad categories:\nGet Started - Covers steps you'll want to take before using certain features.\nGet Going - Provides steps on how to use a certain feature.\n\nAs we add more videos, we'll expand these categories and add new ones that pique your interest!\n\nTip: Video too small? Click  to expand the video player controls, then click the Fullscreen icon .\nGet Started\n\nSet Default User Preferences\n\nLearn how to set global default preferences for all users to start from.\n\n1 min 13 sec\n\nSet Up Alternate Emails for Personnel\n\nLearn how to add different types of work emails for your staff's different roles.\n\n1 min 30 sec\n\nSet Up an Annual Appeal Campaign\n\nLearn how to set up an annual fundraising campaign for multiple parishes or campuses when you're using a centralized model.\n\n1 min 33 sec\n\nSet Up Domain Authentication\n\nLearn how to authenticate your email domains in SendGrid for improved deliverability from MinistryPlatform.\n\n6 min 19 sec\n\nGet Going\n\nAdjust a Pledge\n\nLearn how to update a pledge when a donor is unable to fulfill their commitment.\n\n1 min 35 sec\n\nAI in the Template Editor Tool\n\nLearn how to use the AI components to take your templates to the next level.\n\n1 min 48 sec\n\nBMT: Create a Memorized Donation\n\nLearn how to create a memorized donation in the Batch Manager Tool.\n\n1 min 48 sec\n\nBMT: Create a Pledge Batch\n\nLearn how to create a pledge batch in the Batch Manager Tool.\n\n1 min 35 sec\n\nCheck-In Suite: Overview\n\nA brief overview of how to log in to the Check-In Suite and its home page.\n\n2 min 6 sec\n\nCSS: Customize Your Widgets\n\nLearn how to customize your widgets using our downloadable CSS file.\n\n2 min 32 sec\n\nDonations and Pledges Import Tool\n\nLearn how to import donations and pledges into the Platform.\n\n3 min 55 sec\n\nDonor Statements: Add Your Logo\n\nLearn to add a logo to your donor statements.\n\n1 min 1 sec\n\nDonor ",
+  "videos": [
+    {
+      "vimeoId": "908744796",
+      "category": "Get Started",
+      "title": "Set Default User Preferences",
+      "desc": "Learn how to set global default preferences for all users to start from.",
+      "duration": "1 min 13 sec",
+      "embedUrl": "https://player.vimeo.com/video/908744796",
+      "vimeoUrl": "https://vimeo.com/908744796"
+    },
+    {
+      "vimeoId": "961254489",
+      "category": "Get Started",
+      "title": "Set Up Alternate Emails for Personnel",
+      "desc": "Learn how to add different types of work emails for your staff's different roles.",
+      "duration": "1 min 30 sec",
+      "embedUrl": "https://player.vimeo.com/video/961254489",
+      "vimeoUrl": "https://vimeo.com/961254489"
+    },
+    {
+      "vimeoId": "932534337",
+      "category": "Get Started",
+      "title": "Set Up an Annual Appeal Campaign",
+      "desc": "Learn how to set up an annual fundraising campaign for multiple parishes or campuses when you're using a centralized model.",
+      "duration": "1 min 33 sec",
+      "embedUrl": "https://player.vimeo.com/video/932534337",
+      "vimeoUrl": "https://vimeo.com/932534337"
+    },
+    {
+      "vimeoId": "908844716",
+      "category": "Get Started",
+      "title": "Set Up Domain Authentication",
+      "desc": "Learn how to authenticate your email domains in SendGrid for improved deliverability from MinistryPlatform.",
+      "duration": "6 min 19 sec",
+      "embedUrl": "https://player.vimeo.com/video/908844716",
+      "vimeoUrl": "https://vimeo.com/908844716"
+    },
+    {
+      "vimeoId": "932535744",
+      "category": "Get Going",
+      "title": "Adjust a Pledge",
+      "desc": "Learn how to update a pledge when a donor is unable to fulfill their commitment.",
+      "duration": "1 min 35 sec",
+      "embedUrl": "https://player.vimeo.com/video/932535744",
+      "vimeoUrl": "https://vimeo.com/932535744"
+    },
+    {
+      "vimeoId": "908843583",
+      "category": "Get Going",
+      "title": "AI in the Template Editor Tool",
+      "desc": "Learn how to use the AI components to take your templates to the next level.",
+      "duration": "1 min 48 sec",
+      "embedUrl": "https://player.vimeo.com/video/908843583",
+      "vimeoUrl": "https://vimeo.com/908843583"
+    },
+    {
+      "vimeoId": "1067852288",
+      "category": "Get Going",
+      "title": "BMT: Create a Memorized Donation",
+      "desc": "Learn how to create a memorized donation in the Batch Manager Tool.",
+      "duration": "1 min 48 sec",
+      "embedUrl": "https://player.vimeo.com/video/1067852288",
+      "vimeoUrl": "https://vimeo.com/1067852288"
+    },
+    {
+      "vimeoId": "1082688779",
+      "category": "Get Going",
+      "title": "BMT: Create a Pledge Batch",
+      "desc": "Learn how to create a pledge batch in the Batch Manager Tool.",
+      "duration": "1 min 35 sec",
+      "embedUrl": "https://player.vimeo.com/video/1082688779",
+      "vimeoUrl": "https://vimeo.com/1082688779"
+    },
+    {
+      "vimeoId": "1082687744",
+      "category": "Get Going",
+      "title": "Check-In Suite: Overview",
+      "desc": "A brief overview of how to log in to the Check-In Suite and its home page.",
+      "duration": "2 min 6 sec",
+      "embedUrl": "https://player.vimeo.com/video/1082687744",
+      "vimeoUrl": "https://vimeo.com/1082687744"
+    },
+    {
+      "vimeoId": "1106259717",
+      "category": "Get Going",
+      "title": "CSS: Customize Your Widgets",
+      "desc": "Learn how to customize your widgets using our downloadable CSS file.",
+      "duration": "2 min 32 sec",
+      "embedUrl": "https://player.vimeo.com/video/1106259717",
+      "vimeoUrl": "https://vimeo.com/1106259717"
+    },
+    {
+      "vimeoId": "949303548",
+      "category": "Get Going",
+      "title": "Donations and Pledges Import Tool",
+      "desc": "Learn how to import donations and pledges into the Platform.",
+      "duration": "3 min 55 sec",
+      "embedUrl": "https://player.vimeo.com/video/949303548",
+      "vimeoUrl": "https://vimeo.com/949303548"
+    },
+    {
+      "vimeoId": "1078327082",
+      "category": "Get Going",
+      "title": "Donor Statements: Add Your Logo",
+      "desc": "Learn to add a logo to your donor statements.",
+      "duration": "1 min 1 sec",
+      "embedUrl": "https://player.vimeo.com/video/1078327082",
+      "vimeoUrl": "https://vimeo.com/1078327082"
+    },
+    {
+      "vimeoId": "1079844383",
+      "category": "Get Going",
+      "title": "Donor Statements: Run a Donor Statement",
+      "desc": "Learn to run a donor statement to preview changes made to the accounting company record.",
+      "duration": "44 sec",
+      "embedUrl": "https://player.vimeo.com/video/1079844383",
+      "vimeoUrl": "https://vimeo.com/1079844383"
+    },
+    {
+      "vimeoId": "1077330264",
+      "category": "Get Going",
+      "title": "Donor Statements: Statement Footers",
+      "desc": "Add statement footers and update the address that displays on your statement footers.",
+      "duration": "1 min 23 sec",
+      "embedUrl": "https://player.vimeo.com/video/1077330264",
+      "vimeoUrl": "https://vimeo.com/1077330264"
+    },
+    {
+      "vimeoId": "1076425317",
+      "category": "Get Going",
+      "title": "Donor Statements: Statement Headers",
+      "desc": "Learn to add a new statement header and add programs to statement headers.",
+      "duration": "1 min 24 sec",
+      "embedUrl": "https://player.vimeo.com/video/1076425317",
+      "vimeoUrl": "https://vimeo.com/1076425317"
+    },
+    {
+      "vimeoId": "1078327738",
+      "category": "Get Going",
+      "title": "Donor Statements: The Donor Record",
+      "desc": "Manage several settings for donor statements in the donor record.",
+      "duration": "1 min 51 sec",
+      "embedUrl": "https://player.vimeo.com/video/1078327738",
+      "vimeoUrl": "https://vimeo.com/1078327738"
+    },
+    {
+      "vimeoId": "1040453293",
+      "category": "Get Going",
+      "title": "Create and Export Deposits",
+      "desc": "Learn how to create deposits from finalized batches and export them for use in your accounting system.",
+      "duration": "1 min 35 sec",
+      "embedUrl": "https://player.vimeo.com/video/1040453293",
+      "vimeoUrl": "https://vimeo.com/1040453293"
+    },
+    {
+      "vimeoId": "1033138524",
+      "category": "Get Going",
+      "title": "Enter Deposits into Realm Accounting",
+      "desc": "Learn how to use the Create Deposit Tool to push your deposits from MinistryPlatform to Realm Accounting.",
+      "duration": "1 min 35 sec",
+      "embedUrl": "https://player.vimeo.com/video/1033138524",
+      "vimeoUrl": "https://vimeo.com/1033138524"
+    },
+    {
+      "vimeoId": "1101999617",
+      "category": "Get Going",
+      "title": "Foundational Widgets: The Language & Locale Widget",
+      "desc": "Learn how to preview and add the Language & Locale widget to your website.",
+      "duration": "1 min 55 sec",
+      "embedUrl": "https://player.vimeo.com/video/1101999617",
+      "vimeoUrl": "https://vimeo.com/1101999617"
+    },
+    {
+      "vimeoId": "1102000067",
+      "category": "Get Going",
+      "title": "Foundational Widgets: The User Login Widget",
+      "desc": "Learn how to preview and add the User Login widget to your website.",
+      "duration": "1 min 20 sec",
+      "embedUrl": "https://player.vimeo.com/video/1102000067",
+      "vimeoUrl": "https://vimeo.com/1102000067"
+    },
+    {
+      "vimeoId": "1082689309",
+      "category": "Get Going",
+      "title": "Groups: Assign Participants to Group Roles",
+      "desc": "Assign a group role to your group participants.",
+      "duration": "1 min 37 sec",
+      "embedUrl": "https://player.vimeo.com/video/1082689309",
+      "vimeoUrl": "https://vimeo.com/1082689309"
+    },
+    {
+      "vimeoId": "1081559622",
+      "category": "Get Going",
+      "title": "Groups: Create a New Group",
+      "desc": "Create a new group to better organize your members.",
+      "duration": "56 sec",
+      "embedUrl": "https://player.vimeo.com/video/1081559622",
+      "vimeoUrl": "https://vimeo.com/1081559622"
+    },
+    {
+      "vimeoId": "1081560715",
+      "category": "Get Going",
+      "title": "Groups: Create a New Group Role",
+      "desc": "Add a new group role you can use to assign to members in a group.",
+      "duration": "51 sec",
+      "embedUrl": "https://player.vimeo.com/video/1081560715",
+      "vimeoUrl": "https://vimeo.com/1081560715"
+    },
+    {
+      "vimeoId": "1131745802",
+      "category": "Get Going",
+      "title": "Follow Up with Guests",
+      "desc": "Follow up with guests with the New Message tool or several reports.",
+      "duration": "3 min 38 sec",
+      "embedUrl": "https://player.vimeo.com/video/1131745802",
+      "vimeoUrl": "https://vimeo.com/1131745802"
+    },
+    {
+      "vimeoId": "1105651416",
+      "category": "Get Going",
+      "title": "Products & Options",
+      "desc": "Create a product for an event, add options to the option group, and associate the event with the product.",
+      "duration": "2 min 13 sec",
+      "embedUrl": "https://player.vimeo.com/video/1105651416",
+      "vimeoUrl": "https://vimeo.com/1105651416"
+    },
+    {
+      "vimeoId": "1024747887",
+      "category": "Get Going",
+      "title": "Promotion Routine: Promote by Age",
+      "desc": "Use the Promotion Routine to automatically move group participants to a new group when they reach a certain age.",
+      "duration": "1 min 57 sec",
+      "embedUrl": "https://player.vimeo.com/video/1024747887",
+      "vimeoUrl": "https://vimeo.com/1024747887"
+    },
+    {
+      "vimeoId": "1024780273",
+      "category": "Get Going",
+      "title": "Promotion Routine: Promote by Date",
+      "desc": "Use the Promotion Routine to automatically move group participants to a new group on a specific date.",
+      "duration": "2 min",
+      "embedUrl": "https://player.vimeo.com/video/1024780273",
+      "vimeoUrl": "https://vimeo.com/1024780273"
+    },
+    {
+      "vimeoId": "1032386010",
+      "category": "Get Going",
+      "title": "Realm Accounting & MinistryPlatform Integration Overview",
+      "desc": "A high level overview on Realm Accounting's integration capabilities with MinistryPlatform.",
+      "duration": "1 min 16 sec",
+      "embedUrl": "https://player.vimeo.com/video/1032386010",
+      "vimeoUrl": "https://vimeo.com/1032386010"
+    },
+    {
+      "vimeoId": "1131745136",
+      "category": "Get Going",
+      "title": "Searching: Advanced Techniques",
+      "desc": "Learn to search MinistryPlatform with advanced wildcards.",
+      "duration": "4 min 13 sec",
+      "embedUrl": "https://player.vimeo.com/video/1131745136",
+      "vimeoUrl": "https://vimeo.com/1131745136"
+    },
+    {
+      "vimeoId": "1129301423",
+      "category": "Get Going",
+      "title": "Searching: The Basics",
+      "desc": "Learn to search MinistryPlatform with text, commas, and basic wildcards.",
+      "duration": "2 min 58 sec",
+      "embedUrl": "https://player.vimeo.com/video/1129301423",
+      "vimeoUrl": "https://vimeo.com/1129301423"
+    },
+    {
+      "vimeoId": "1021762732",
+      "category": "Get Going",
+      "title": "Unsubscribe Snippets",
+      "desc": "Learn how to insert Unsubscribe links in your emails and change the link text.",
+      "duration": "1 min 20 sec",
+      "embedUrl": "https://player.vimeo.com/video/1021762732",
+      "vimeoUrl": "https://vimeo.com/1021762732"
+    },
+    {
+      "vimeoId": "1001250617",
+      "category": "Get Going",
+      "title": "Working with Data: Add People to a Group",
+      "desc": "Learn how add people to a Group.",
+      "duration": "1 min 48 sec",
+      "embedUrl": "https://player.vimeo.com/video/1001250617",
+      "vimeoUrl": "https://vimeo.com/1001250617"
+    },
+    {
+      "vimeoId": "1003633901",
+      "category": "Get Going",
+      "title": "Working with Data: Manage Data with Page Views",
+      "desc": "Learn how to use page views to keep your data clean and updated.",
+      "duration": "1 min 33 sec",
+      "embedUrl": "https://player.vimeo.com/video/1003633901",
+      "vimeoUrl": "https://vimeo.com/1003633901"
+    },
+    {
+      "vimeoId": "1003723447",
+      "category": "Get Going",
+      "title": "Working with Data: Selections",
+      "desc": "Learn how use selections to perform actions in MinistryPlatform.",
+      "duration": "1 min 27 sec",
+      "embedUrl": "https://player.vimeo.com/video/1003723447",
+      "vimeoUrl": "https://vimeo.com/1003723447"
+    },
+    {
+      "vimeoId": "1003252823",
+      "category": "Get Going",
+      "title": "Working with Data: The Assign Button",
+      "desc": "Learn how to mass assign information to all the people you select at once.",
+      "duration": "1 min 8 sec",
+      "embedUrl": "https://player.vimeo.com/video/1003252823",
+      "vimeoUrl": "https://vimeo.com/1003252823"
+    }
+  ]
+}

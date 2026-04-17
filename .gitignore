@@ -1,0 +1,7 @@
+node_modules/
+_discovery/raw/
+_discovery/urls.pilot.json
+_discovery/urls.pilot.json.bak
+.playwright-mcp/
+*.log
+.DS_Store
